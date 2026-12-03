@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Local research PDFs
+kdb/papers/*.pdf
+
+# Local DuckLake database
+lake/
+*.ducklake
+*.duckdb
+
+# Extraction checkpoints and backups
+checkpoints/
+backups/
+
+# Local configuration and generated files
+kdb.toml
+kdb/annotated/
+*.py.bak
+
+# Local configuration backups
+*.before-agent
