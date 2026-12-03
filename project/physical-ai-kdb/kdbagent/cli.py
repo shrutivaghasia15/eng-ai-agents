@@ -146,7 +146,7 @@ def main(argv: list[str] | None = None) -> int:
             # Read the current local Git commit, if available.
             git_result = subprocess.run(
                 ["git", "rev-parse", "HEAD"],
-                cwd=toml.absolute().parent,
+                cwd=root.absolute().parent,
                 capture_output=True,
                 text=True,
                 check=False,
